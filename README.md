@@ -1,5 +1,7 @@
 # qwen25-7b-fp8-quant-pipeline
 
+**FP8 quantization of Qwen2.5-7B with NVIDIA ModelOpt: ≤0.1 pt accuracy loss (0.8053 → 0.8047 on winogrande, arc_easy and piqa), gated by LM Eval Harness.**
+
 [![Deploy to KFP](https://github.com/miramar-labs-org/qwen25-7b-fp8-quant-pipeline/actions/workflows/deploy-kfp.yaml/badge.svg)](https://github.com/miramar-labs-org/qwen25-7b-fp8-quant-pipeline/actions/workflows/deploy-kfp.yaml)
 [![Undeploy from KFP](https://github.com/miramar-labs-org/qwen25-7b-fp8-quant-pipeline/actions/workflows/undeploy-kfp.yaml/badge.svg)](https://github.com/miramar-labs-org/qwen25-7b-fp8-quant-pipeline/actions/workflows/undeploy-kfp.yaml)
 
